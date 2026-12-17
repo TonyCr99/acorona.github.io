@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joaquín Corona · Coming soon</title>
+<meta name="claude:search" content="Bilingual coming soon page for an IT support professional's portfolio site. Shows the name, role, a short note that the site is under construction and links to LinkedIn and GitHub, with an English and Spanish switch. Deep teal full-screen page, like a minimal under construction placeholder.">
+<meta name="description" content="IT Support Engineer · Endpoint management and automation. Portfolio coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0b5d63,#0d1416);--ink:#fff;--soft:light-dark(#cfe3e4,#9fb0b3);--line:rgba(255,255,255,.25)}
+*{box-sizing:border-box;min-width:0}
+html[data-lang=en] .es,html[data-lang=es] .en{display:none}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+header,footer{padding:20px clamp(16px,5vw,48px);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font:20px "Libre Caslon Text",Georgia,serif}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px Inter,sans-serif;border:0;background:none;color:var(--ink);min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#0b5d63}
+main{display:grid;align-content:center;padding:0 clamp(16px,5vw,48px);max-width:900px}
+.kicker{color:var(--soft);font-weight:600;margin-bottom:14px}
+h1{font:400 clamp(36px,6vw,60px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0}
+p{font-size:clamp(17px,1.8vw,19px);color:var(--soft);max-width:56ch;margin:20px 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+a.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
+a.btn.main{background:#fff;color:#0b5d63}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.bar{height:4px;background:var(--line);border-radius:2px;margin-top:40px;max-width:320px;overflow:hidden}
+.bar i{display:block;height:100%;width:35%;background:#fff;animation:m 2.4s ease-in-out infinite alternate}
+@keyframes m{to{transform:translateX(185%)}}
+@media(prefers-reduced-motion:reduce){.bar i{animation:none}}
+footer{color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">Joaquín Corona</span>
+  <div class="lang" role="group" aria-label="Language / Idioma"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
+</header>
+<main>
+  <div class="kicker">IT Support Engineer · Endpoint management &amp; automation</div>
+  <h1><span class="en">My portfolio is under construction.</span><span class="es">Mi portafolio está en construcción.</span></h1>
+  <p><span class="en">Lab case studies on Intune, Autopilot, Microsoft Graph and automation with PowerShell and Python are on the way. Meanwhile, you can find me here:</span><span class="es">Pronto encontrarás casos de estudio de laboratorio con Intune, Autopilot, Microsoft Graph y automatización con PowerShell y Python. Mientras tanto, puedes encontrarme aquí:</span></p>
+  <div class="btns">
+    <a class="btn main" href="https://www.linkedin.com/in/jcoroa">LinkedIn</a>
+    <a class="btn" href="https://github.com/TonyCr99">GitHub</a>
+  </div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+</main>
+<footer><span>© 2026 Joaquín Corona</span><span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></footer>
+<script>
+{
+const set=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;
+ for(const x of['en','es'])document.getElementById('b-'+x).setAttribute('aria-pressed',x===l);
+ try{localStorage.setItem('lang',l)}catch(e){}};
+document.getElementById('b-en').onclick=()=>set('en');document.getElementById('b-es').onclick=()=>set('es');
+let s=null;try{s=localStorage.getItem('lang')}catch(e){}
+if(s==='es'||s==='en')set(s);else if((navigator.language||'').startsWith('es'))set('es');
+}
+</script>
+</body>
+</html>
