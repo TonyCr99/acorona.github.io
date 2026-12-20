@@ -74,7 +74,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-off
 .tape span{flex:none;font:400 clamp(22px,2.6vw,34px)/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
 
 /* ===== Footer ===== */
-.foot{background:var(--char);border-top:6px solid transparent;border-image:var(--stripes) 6;padding-block:20px 28px;color:var(--dusty)}
+.foot{background:var(--char);border-top:1px solid var(--rule);padding-block:20px 28px;color:var(--dusty)}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 28px}
 .foot ul{display:flex;flex-wrap:wrap;gap:6px 24px;list-style:none;margin:0;padding:0}
 .foot a{display:inline-flex;min-height:36px;align-items:center;text-decoration:none;color:var(--white)}
