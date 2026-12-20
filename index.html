@@ -15,11 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Rubik+Dirt&family=Montserrat:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--amarillo:#CCBB51;--oxido:#64160A;--bg:#2D2524;--lila:#B898B2;--lila2:#C0A3AF;--ink:#2D2524;--mute:#3a302e;--dim:#4a3e3b;--line:rgba(45,37,36,.28);--hueso:#E3E8E2;--acento:#CCBB51}
+:root{color-scheme:light;--amarillo:#CCBB51;--oxido:#64160A;--bg:#2D2524;--lila:#AA8AA4;--lila2:#C0A3AF;--ink:#2D2524;--mute:#F4F1F2;--dim:#EFE7EC;--line:rgba(45,37,36,.28);--hueso:#E3E8E2;--acento:#CCBB51}
 *{box-sizing:border-box;min-width:0}
 html[data-lang=en] .es,html[data-lang=es] .en{display:none}
 html{scroll-behavior:smooth;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:#fff;font:15px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
 .top{max-width:760px;margin:0 auto;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;background:var(--bg)}
@@ -29,16 +29,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .lang button[aria-pressed=true]{background:var(--lila);color:var(--ink)}
 .lang button:focus-visible{outline-color:var(--lila)}
 main{max-width:760px;margin:0 auto;padding:0 28px 72px;background:var(--lila);overflow:hidden}
-.hero{position:relative;border-bottom:3px solid var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .14 0 0 0 0 .14 0 0 0 -2.2 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#B898B2 0%,#A08396 30%,#6D5D5A 62%,#413B38 82%,#2D2524 100%);margin:0 -28px 40px;padding:26px 22px 22px 36px;display:grid;grid-template-columns:minmax(0,1fr) 44%;align-items:center;gap:10px}
-.hero img{width:100%;height:auto;display:block;transform:rotate(-2deg);filter:drop-shadow(4px 6px 0 rgba(45,37,36,.45))}
-.hero .txt{display:flex;flex-direction:column;align-items:flex-start;gap:30px}
-.hero .role{margin-left:12%;transform:rotate(-8deg)}
-.role{font-weight:700;font-size:13px;letter-spacing:.4em;text-transform:uppercase;background:var(--amarillo);color:var(--ink);padding:6px 10px 6px 14px;box-shadow:2px 3px 0 rgba(45,37,36,.35)}
+.hero{position:relative;border-bottom:3px solid var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .14 0 0 0 0 .14 0 0 0 -2.2 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#AA8AA4 0%,#A08396 30%,#6D5D5A 62%,#413B38 82%,#2D2524 100%);margin:0 -28px 40px;padding:26px 0 0 36px;display:grid;grid-template-columns:minmax(0,1fr) 46%;align-items:end;gap:10px}
+.hero img{width:100%;height:auto;display:block;align-self:end;margin-bottom:-1px}
+.hero .txt{display:flex;flex-direction:column;align-items:flex-start;gap:34px;align-self:center;padding:8px 0 26px}
+.role{position:relative;font:400 15px/1 "Archivo Black",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#111;padding:11px 46px;background:linear-gradient(#111,#111) top/100% 3px no-repeat,linear-gradient(#111,#111) bottom/100% 3px no-repeat,var(--amarillo);box-shadow:2px 4px 0 rgba(20,16,15,.35);white-space:nowrap}
+.role::before,.role::after{content:"";position:absolute;top:3px;bottom:3px;width:30px;background:repeating-linear-gradient(-45deg,#111 0 7px,var(--amarillo) 7px 14px)}
+.role::before{left:0}.role::after{right:0}
+.hero .role{margin-left:8%;transform:rotate(-7deg)}
 h1{font:400 clamp(34px,8.4vw,74px)/.9 "Rubik Dirt",sans-serif;margin:0;color:var(--hueso);text-transform:uppercase;letter-spacing:-.01em}
 .facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 0 52px}
-.facts b{display:block;font:500 64px/1 "Bodoni Moda",serif;color:var(--oxido)}
+.facts b{display:block;font:500 64px/1 "Bodoni Moda",serif;color:#fff}
 .facts b i{font:600 .45em Montserrat,sans-serif;font-style:normal;vertical-align:.95em;margin-right:3px;color:var(--acento)}
-.facts span{font-size:13px;font-weight:600;color:var(--ink);display:block;max-width:12em;line-height:1.35;margin-top:4px}
+.facts span{font-size:13px;font-weight:600;color:#fff;display:block;max-width:12em;line-height:1.35;margin-top:4px}
 h2{font:400 22px/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:0 0 24px;color:var(--ink);display:inline-block;padding-bottom:6px;border-bottom:5px solid var(--acento)}
 section{margin-bottom:52px}
 p{margin:0;color:var(--mute)}
@@ -58,12 +60,12 @@ details[open] summary::after{content:"–"}
 .case dt{font-weight:700;margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
 .steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .steps li{background:var(--ink);color:var(--amarillo);border-radius:4px;padding:3px 9px}
-.est{font-weight:700;color:var(--ink)}
+.est{font-weight:700;color:#fff}
 .links .row{margin-bottom:12px}
 .links a{text-decoration:none;font-weight:600;border-bottom:3px solid var(--acento)}
 .links a::after{content:" ↗"}
 footer{max-width:760px;margin:0 auto;padding:18px 28px 40px;color:var(--lila2);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
-@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{margin:0 -18px 36px;padding:20px 12px 18px 18px;grid-template-columns:minmax(0,1fr) 42%;gap:6px}.hero .txt{gap:18px}.hero .role{margin-left:4%}.role{letter-spacing:.3em;font-size:11px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
+@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{margin:0 -18px 36px;padding:20px 0 0 18px;grid-template-columns:minmax(0,1fr) 44%;gap:4px}.hero .txt{gap:20px;padding-bottom:16px}.hero .role{margin-left:0;font-size:10px;padding:8px 30px}.role::before,.role::after{width:20px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
