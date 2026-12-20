@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joaquín Corona · IT Support & Endpoint</title>
+<link rel="canonical" href="https://acorona.net/">
+<meta property="og:title" content="Joaquín Corona · IT Support & Endpoint Management">
+<meta property="og:description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
+<meta property="og:image" content="https://acorona.net/foto.jpg">
+<meta property="og:url" content="https://acorona.net/">
 <meta name="claude:search" content="Bilingual personal portfolio website for an IT support and endpoint management professional. Visitors read three anonymized lab case studies with flow diagrams, a skills and certifications list, freelance IT services and contact links. Clean white page with a deep teal accent, like a professional one-page resume site.">
-<meta name="description" content="IT Support Engineer focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
+<meta name="description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -37,10 +42,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offse
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--teal);color:var(--teal)}
 .btn.main{background:var(--teal);color:var(--bg)}
 .portrait{position:relative;aspect-ratio:4/5;background:var(--band);border-radius:4px;overflow:hidden;display:grid;place-items:center}
-.portrait svg{position:absolute;inset:0;width:100%;height:100%}
-.portrait .ph{position:relative;text-align:center;color:#fff}
-.portrait .ph b{display:block;font:400 72px "Libre Caslon Text",serif}
-.portrait .ph span{font-size:14px;opacity:.8}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid var(--rule)}
 .facts div{font-size:14px;color:var(--mute)}.facts b{display:block;font:400 28px "Libre Caslon Text",serif;color:var(--ink)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.portrait{max-width:340px;aspect-ratio:1}}
@@ -99,11 +101,11 @@ footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(
 <main id="top">
 <div class="wrap hero">
   <div>
-    <div class="kicker"><span class="en">IT Support Engineer · Mexico City · Remote</span><span class="es">IT Support Engineer · Ciudad de México · Remoto</span></div>
+    <div class="kicker"><span class="en">IT Support Specialist · Endpoint Management · Mexico City</span><span class="es">IT Support Specialist · Endpoint Management · Ciudad de México</span></div>
     <h1><span class="en">I keep a 1,000+ device fleet running, and I automate the repetitive parts.</span><span class="es">Mantengo funcionando una flota de más de 1,000 equipos y automatizo lo repetitivo.</span></h1>
     <p class="lead"><span class="en">Ten years in IT support, four of them in a global Microsoft 365 and Intune environment across North America and Latin America. I build lab projects in Intune, Autopilot, Microsoft Graph, PowerShell and Python, and I'm preparing for MD-102.</span><span class="es">Diez años en soporte TI, cuatro de ellos en un entorno global de Microsoft 365 e Intune en Norteamérica y Latinoamérica. Construyo proyectos de laboratorio con Intune, Autopilot, Microsoft Graph, PowerShell y Python, y me preparo para MD-102.</span></p>
     <div class="btns">
-      <a class="btn main" href="cv.pdf"><span class="en">Download CV</span><span class="es">Descargar CV</span></a>
+      <a class="btn main" href="cv.pdf" target="_blank" rel="noopener"><span class="en">Download CV</span><span class="es">Descargar CV</span></a>
       <a class="btn" href="https://www.linkedin.com/in/jcoroa">LinkedIn</a>
       <a class="btn" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
     </div>
@@ -113,15 +115,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(
       <div><b>80+</b><span class="en">tickets a month</span><span class="es">tickets al mes</span></div>
     </div>
   </div>
-  <div class="portrait" aria-label="Photo">
-    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g stroke="#5fc3c9" stroke-opacity=".35" fill="none" stroke-width="1.5">
-        <path d="M40 80H180V200H320M80 420V300H220V140M360 460V360H260"/>
-      </g>
-      <g fill="#5fc3c9" fill-opacity=".55"><circle cx="40" cy="80" r="5"/><circle cx="320" cy="200" r="5"/><circle cx="80" cy="420" r="5"/><circle cx="220" cy="140" r="5"/><circle cx="260" cy="360" r="5"/></g>
-    </svg>
-    <div class="ph"><b>JC</b><span class="en">Your photo goes here</span><span class="es">Aquí va tu foto</span></div>
-  </div>
+  <div class="portrait"><img src="foto.jpg" width="720" height="720" alt="Joaquín Corona"></div>
 </div>
 
 <section id="work"><div class="wrap">
@@ -152,7 +146,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(
     <p class="intro" style="margin:0"><span class="en">Open to remote IT Support and Endpoint roles, and to freelance projects.</span><span class="es">Abierto a puestos remotos de IT Support y Endpoint, y a proyectos freelance.</span></p>
   </div>
   <ul>
-    <li><span class="en">Email</span><span class="es">Correo</span><a href="mailto:joaquin_antonio19@hotmail.com">joaquin_antonio19@hotmail.com</a></li>
+    <li><span class="en">Email</span><span class="es">Correo</span><a href="mailto:hola@acorona.net">hola@acorona.net</a></li>
     <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jcoroa">linkedin.com/in/jcoroa</a></li>
     <li><span>GitHub</span><a href="https://github.com/TonyCr99">github.com/TonyCr99</a></li>
   </ul>
