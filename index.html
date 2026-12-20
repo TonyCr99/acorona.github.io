@@ -4,210 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joaquín Corona · IT Support & Endpoint</title>
+<meta name="claude:search" content="Minimal dark one-column personal site for an IT support and endpoint management professional. Visitors read a short bio, work experience with years and tools, lab projects with expandable details, certifications, freelance services and contact links, in English or Spanish. Looks like a compact online resume or developer homepage.">
+<meta name="description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <link rel="canonical" href="https://acorona.net/">
 <meta property="og:title" content="Joaquín Corona · IT Support & Endpoint Management">
 <meta property="og:description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <meta property="og:image" content="https://acorona.net/foto.jpg">
 <meta property="og:url" content="https://acorona.net/">
-<meta name="claude:search" content="Bilingual personal portfolio website for an IT support and endpoint management professional. Visitors read three anonymized lab case studies with flow diagrams, a skills and certifications list, freelance IT services and contact links. Clean white page with a deep teal accent, like a professional one-page resume site.">
-<meta name="description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%235fc3c9'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%230a0a0a'%3EAC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e8eeef);--mute:light-dark(#555b63,#9fb0b3);--teal:light-dark(#0b5d63,#5fc3c9);--band:light-dark(#0b5d63,#0f3337);--rule:light-dark(#dfe3e6,#24343a);--card:light-dark(#f4f7f7,#13201f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0a0a0a;--ink:#f2f2f2;--mute:#9a9a9a;--dim:#6b6b6b;--line:#1f1f1f;--acc:#5fc3c9}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 html[data-lang=en] .es,html[data-lang=es] .en{display:none}
-h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
-h1{font-size:clamp(34px,5.5vw,52px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}h3{font-size:24px}
-a{color:var(--teal)}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-nav{display:flex;align-items:center;gap:20px;min-height:60px}
-nav .logo{font-family:"Libre Caslon Text",serif;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto}
-nav .links{display:flex;gap:18px;overflow-x:auto}
-nav .links a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
-nav .links a:hover{color:var(--teal)}
-.lang{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
-.lang button{font:600 14px Inter,sans-serif;border:0;background:none;color:var(--ink);min-width:44px;min-height:36px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--teal);color:var(--bg)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){nav .links{display:none}}
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(40px,7vw,88px) 0}
-.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:58ch;margin:20px 0 28px}
-.kicker{color:var(--teal);font-weight:600;margin-bottom:14px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--teal);color:var(--teal)}
-.btn.main{background:var(--teal);color:var(--bg)}
-.portrait{position:relative;aspect-ratio:4/5;background:var(--band);border-radius:4px;overflow:hidden;display:grid;place-items:center}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid var(--rule)}
-.facts div{font-size:14px;color:var(--mute)}.facts b{display:block;font:400 28px "Libre Caslon Text",serif;color:var(--ink)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.portrait{max-width:340px;aspect-ratio:1}}
-section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--rule)}
-.intro{color:var(--mute);max-width:66ch;margin:0 0 36px}
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);padding:36px 0;border-top:1px solid var(--rule)}
-.case:first-of-type{border-top:0}
-.case .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);margin-bottom:8px}
-.case dl{margin:16px 0 0}.case dt{font-weight:600;margin-top:12px}.case dd{margin:2px 0 0;color:var(--mute)}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.stack span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--rule)}
-.flow{background:var(--card);border-radius:4px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:0}
-.step{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;position:relative;padding-bottom:18px}
-.step:last-child{padding-bottom:0}
-.step i{width:36px;height:36px;border-radius:50%;background:var(--teal);color:var(--bg);display:grid;place-items:center;font:600 14px Inter;font-style:normal}
-.step:not(:last-child)::after{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:var(--teal);opacity:.35}
-.step b{display:block}.step small{color:var(--mute);font-size:14px}
-.result{margin-top:18px;padding:16px;border-left:4px solid var(--teal);background:var(--bg)}
-.result strong{font:400 30px "Libre Caslon Text",serif;display:block}
-.result small{color:var(--mute);font-size:13px}
-.repo{font-size:14px;color:var(--mute);margin-top:12px}
-@media(max-width:860px){.case{grid-template-columns:1fr}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
-.grid>div{padding:22px;background:var(--card);border-radius:4px}
-.grid h3{font-size:20px;margin-bottom:8px}.grid p{margin:0;color:var(--mute);font-size:15px}
-.certs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.cert{padding:14px 18px;border:1px solid var(--rule);border-radius:4px}
-.cert b{display:block}.cert small{color:var(--mute)}
-.cert.on{border-color:var(--teal)}
-.services{background:var(--band);color:#fff;border:0}
-.services .intro{color:#cfe3e4}.services a{color:#fff}
-.services .grid>div{background:rgba(255,255,255,.08)}.services .grid p{color:#d7e8e9}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact ul{list-style:none;padding:0;margin:0}.contact li{padding:14px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.contact li span{color:var(--mute)}
-@media(max-width:760px){.contact{grid-template-columns:1fr}}
-footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
-.note{font-size:13px;color:var(--mute)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.top{position:fixed;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;z-index:2;pointer-events:none}
+.top>*{pointer-events:auto}
+.mark{display:grid;grid-template-columns:repeat(3,9px);gap:2px;text-decoration:none}
+.mark i{width:9px;height:9px;border-radius:2px;background:var(--acc)}
+.mark i:nth-child(2n){background:#2f8f95}.mark i:nth-child(3n){background:#d7f0f1}.mark i:nth-child(5){border-radius:50%}
+.lang{display:flex;background:#151515;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:500 13px Inter,sans-serif;border:0;background:none;color:var(--mute);min-width:44px;min-height:34px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{max-width:620px;margin:0 auto;padding:112px 20px 80px}
+header{display:flex;align-items:center;gap:22px;margin-bottom:56px}
+header img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#1a1a1a;flex:none;box-shadow:0 0 0 1px #262626}
+h1{font-size:24px;font-weight:500;margin:0;line-height:1.2}
+.role{color:var(--mute);margin-top:4px}
+h2{font-size:15px;font-weight:500;margin:0 0 22px}
+section{margin-bottom:56px}
+p{margin:0;color:var(--mute)}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;margin-bottom:30px}
+.row:last-child{margin-bottom:0}
+.when{color:var(--dim)}
+.what b{font-weight:500;display:block;margin-bottom:4px}
+.what p{margin-bottom:8px}
+.tags{color:var(--dim);font-size:14px}
+.badge{display:inline-block;font-size:12px;color:var(--acc);border:1px solid #1f4c4f;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--ink);font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--dim)}
+details[open] summary::after{content:"–"}
+.case{border-left:1px solid var(--line);padding:6px 0 4px 16px;margin-top:6px;font-size:14px}
+.case dt{color:var(--ink);margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
+.steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.steps li{background:#141414;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:var(--mute)}
+.steps li+li::before{content:"→";color:var(--dim);margin:0 6px 0 -2px}
+.est{color:var(--acc)}
+.links .row{margin-bottom:14px}
+.links a{text-decoration:none;border-bottom:1px solid #333}
+.links a:hover{border-color:var(--ink)}
+.links a::after{content:" ↗";color:var(--dim)}
+footer{color:var(--dim);font-size:13px;margin-top:72px}
+@media(max-width:520px){header{flex-direction:column;align-items:flex-start;gap:16px}.row{grid-template-columns:1fr}.when{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-  <a class="logo" href="#top">Joaquín Corona</a>
-  <div class="links">
-    <a href="#work"><span class="en">Case studies</span><span class="es">Casos</span></a>
-    <a href="#skills"><span class="en">Skills</span><span class="es">Habilidades</span></a>
-    <a href="#services"><span class="en">Services</span><span class="es">Servicios</span></a>
-    <a href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
-  </div>
-  <div class="lang" role="group" aria-label="Language / Idioma">
-    <button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button>
-  </div>
-</nav></div></header>
-
-<main id="top">
-<div class="wrap hero">
-  <div>
-    <div class="kicker"><span class="en">IT Support Specialist · Endpoint Management · Mexico City</span><span class="es">IT Support Specialist · Endpoint Management · Ciudad de México</span></div>
-    <h1><span class="en">I keep a 1,000+ device fleet running, and I automate the repetitive parts.</span><span class="es">Mantengo funcionando una flota de más de 1,000 equipos y automatizo lo repetitivo.</span></h1>
-    <p class="lead"><span class="en">Ten years in IT support, four of them in a global Microsoft 365 and Intune environment across North America and Latin America. I build lab projects in Intune, Autopilot, Microsoft Graph, PowerShell and Python, and I'm preparing for MD-102.</span><span class="es">Diez años en soporte TI, cuatro de ellos en un entorno global de Microsoft 365 e Intune en Norteamérica y Latinoamérica. Construyo proyectos de laboratorio con Intune, Autopilot, Microsoft Graph, PowerShell y Python, y me preparo para MD-102.</span></p>
-    <div class="btns">
-      <a class="btn main" href="cv.pdf" target="_blank" rel="noopener"><span class="en">Download CV</span><span class="es">Descargar CV</span></a>
-      <a class="btn" href="https://www.linkedin.com/in/jcoroa">LinkedIn</a>
-      <a class="btn" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
-    </div>
-    <div class="facts">
-      <div><b>10</b><span class="en">years in IT</span><span class="es">años en TI</span></div>
-      <div><b>1,000+</b><span class="en">devices supported</span><span class="es">equipos soportados</span></div>
-      <div><b>80+</b><span class="en">tickets a month</span><span class="es">tickets al mes</span></div>
-    </div>
-  </div>
-  <div class="portrait"><img src="foto.jpg" width="720" height="720" alt="Joaquín Corona"></div>
+<div class="top">
+  <a class="mark" href="#" aria-label="acorona.net"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></a>
+  <div class="lang" role="group" aria-label="Language / Idioma"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
 </div>
 
-<section id="work"><div class="wrap">
-  <h2><span class="en">Case studies</span><span class="es">Casos de estudio</span></h2>
-  <p class="intro"><span class="en">Each project is an anonymized lab rebuild of a real problem I've seen in IT support. No company names or internal data. Results are estimates until the tools run in production.</span><span class="es">Cada proyecto es una réplica de laboratorio, anónima, de un problema real que he visto en soporte TI. Sin nombres de empresa ni datos internos. Los resultados son estimaciones hasta que las herramientas se usen en producción.</span></p>
-  <div id="cases"></div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-  <h2><span class="en">Skills</span><span class="es">Habilidades</span></h2>
-  <div class="grid" id="skillgrid"></div>
-  <div class="certs">
-    <div class="cert on"><b>MD-102 · Endpoint Administrator</b><small class="en">In progress, target Feb 2027</small><small class="es">En curso, meta feb 2027</small></div>
-    <div class="cert"><b>AZ-900 · Azure Fundamentals</b><small class="en">Certified</small><small class="es">Certificado</small></div>
-    <div class="cert"><b>ITSM</b><small class="en">IT Service Management</small><small class="es">Gestión de servicios TI</small></div>
-  </div>
-</div></section>
-
-<section id="services" class="services"><div class="wrap">
-  <h2><span class="en">Freelance IT services</span><span class="es">Servicios de TI freelance</span></h2>
-  <p class="intro"><span class="en">For small businesses and home offices in Mexico City, on-site or remote.</span><span class="es">Para pequeñas empresas y oficinas en casa en CDMX, en sitio o remoto.</span></p>
-  <div class="grid" id="svcgrid"></div>
-</div></section>
-
-<section id="contact"><div class="wrap contact">
+<main>
+<header>
+  <img src="foto.jpg" width="720" height="720" alt="Joaquín Corona">
   <div>
-    <h2><span class="en">Let's talk</span><span class="es">Hablemos</span></h2>
-    <p class="intro" style="margin:0"><span class="en">Open to remote IT Support and Endpoint roles, and to freelance projects.</span><span class="es">Abierto a puestos remotos de IT Support y Endpoint, y a proyectos freelance.</span></p>
+    <h1>Joaquín Corona</h1>
+    <div class="role">IT Support Specialist · Endpoint Management</div>
   </div>
-  <ul>
-    <li><span class="en">Email</span><span class="es">Correo</span><a href="mailto:hola@acorona.net">hola@acorona.net</a></li>
-    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jcoroa">linkedin.com/in/jcoroa</a></li>
-    <li><span>GitHub</span><a href="https://github.com/TonyCr99">github.com/TonyCr99</a></li>
-  </ul>
-</div></section>
-</main>
+</header>
 
-<footer><div class="wrap">© 2026 Joaquín Corona · acorona.net</div></footer>
+<section>
+  <h2><span class="en">About</span><span class="es">Sobre mí</span></h2>
+  <p><span class="en">I'm Tony. I've worked in IT since 2016, and for the last four years I've supported a 1,000+ device Microsoft 365 and Intune environment for teams across North America and Latin America. I like fixing things for good: I automate repetitive work with PowerShell and Python and rebuild real problems as lab projects. Preparing for MD-102.</span><span class="es">Soy Tony. Trabajo en TI desde 2016 y los últimos cuatro años he dado soporte a un entorno de Microsoft 365 e Intune con más de 1,000 equipos, para equipos en Norteamérica y Latinoamérica. Me gusta resolver las cosas de raíz: automatizo el trabajo repetitivo con PowerShell y Python y recreo problemas reales como proyectos de laboratorio. Me preparo para MD-102.</span></p>
+</section>
+
+<section>
+  <h2><span class="en">Work Experience</span><span class="es">Experiencia</span></h2>
+  <div id="work"></div>
+</section>
+
+<section>
+  <h2><span class="en">Lab Projects</span><span class="es">Proyectos de laboratorio</span></h2>
+  <p style="margin:-10px 0 24px;font-size:14px;color:var(--dim)"><span class="en">Anonymized rebuilds of real IT problems. Results are estimates until tested in production.</span><span class="es">Réplicas anónimas de problemas reales de TI. Los resultados son estimaciones hasta probarse en producción.</span></p>
+  <div id="labs"></div>
+</section>
+
+<section>
+  <h2><span class="en">Certifications</span><span class="es">Certificaciones</span></h2>
+  <div id="certs"></div>
+</section>
+
+<section>
+  <h2><span class="en">Freelance Services</span><span class="es">Servicios freelance</span></h2>
+  <div id="svc"></div>
+</section>
+
+<section class="links">
+  <h2><span class="en">Links</span><span class="es">Enlaces</span></h2>
+  <div class="row"><div class="when"><span class="en">Email</span><span class="es">Correo</span></div><div><a href="mailto:hola@acorona.net">hola@acorona.net</a></div></div>
+  <div class="row"><div class="when">LinkedIn</div><div><a href="https://www.linkedin.com/in/jcoroa">in/jcoroa</a></div></div>
+  <div class="row"><div class="when">GitHub</div><div><a href="https://github.com/TonyCr99">@TonyCr99</a></div></div>
+  <div class="row"><div class="when">CV</div><div><a href="cv.pdf" target="_blank" rel="noopener">PDF</a></div></div>
+</section>
+
+<footer>© 2026 Joaquín Corona · <span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></footer>
+</main>
 
 <script>
 {
 const T=(en,es)=>`<span class="en">${en}</span><span class="es">${es}</span>`;
-const cases=[
- {tag:T('Automation · Lab prototype','Automatización · Prototipo de laboratorio'),
-  t:T('Laptop procurement in minutes, not an hour','Compras de laptops en minutos, no en una hora'),
-  p:T('Every laptop request meant copying data between the ticketing system and the ERP by hand, building quotes and purchase orders one field at a time.','Cada solicitud de laptop implicaba copiar datos a mano entre el sistema de tickets y el ERP, armando cotizaciones y órdenes de compra campo por campo.'),
-  s:T('A Python tool reads the approved ticket, creates the quote and purchase order through the ERP API, and uses browser automation for the steps that have no API.','Una herramienta en Python lee el ticket aprobado, crea la cotización y la orden de compra vía la API del ERP, y usa automatización de navegador para los pasos sin API.'),
-  stack:['Python','Jira REST API','NetSuite API','Playwright'],
-  flow:[[T('Approved request','Solicitud aprobada'),'Jira'],[T('Read and validate fields','Leer y validar campos'),'Python'],[T('Create quote and PO','Crear cotización y OC'),'NetSuite API'],[T('Steps with no API','Pasos sin API'),'Playwright'],[T('Ticket updated with PO','Ticket actualizado con OC'),'Jira']],
-  r:'~40 → ~5 min',rl:T('per request, estimated. Pilot not started yet.','por solicitud, estimado. Aún sin piloto.')},
- {tag:T('Endpoint · Design proposal','Endpoint · Propuesta de diseño'),
-  t:T('Zero-touch laptops for staff with no local IT','Laptops listas sin tocar para personal sin TI local'),
-  p:T('New hires in cities without IT staff waited for a technician or a shipped, pre-configured laptop.','Las nuevas contrataciones en ciudades sin TI local esperaban a un técnico o una laptop preconfigurada enviada.'),
-  s:T('The vendor ships the laptop sealed. Windows Autopilot enrolls it on first boot, an Azure Function uses Microsoft Graph to assign the user, groups and apps, and Intune applies policy.','El proveedor envía la laptop sellada. Windows Autopilot la inscribe al primer encendido, una Azure Function usa Microsoft Graph para asignar usuario, grupos y apps, e Intune aplica las políticas.'),
-  stack:['Windows Autopilot','Intune','Azure Functions','Microsoft Graph','PowerShell'],
-  flow:[[T('Laptop shipped sealed','Laptop enviada sellada'),T('Vendor','Proveedor')],[T('First boot, Autopilot','Primer encendido, Autopilot'),'Entra ID'],[T('Assign user, groups, apps','Asignar usuario, grupos, apps'),'Azure Functions + Graph'],[T('Policies and apps','Políticas y apps'),'Intune'],[T('Ready to work','Lista para trabajar'),T('User','Usuario')]],
-  r:T('Same-day setup','Configuración el mismo día'),rl:T('target, estimated. To be tested in a demo tenant.','meta, estimada. Se probará en un tenant de prueba.')},
- {tag:T('Asset management · In progress','Gestión de activos · En curso'),
-  t:T('Inventory and equipment agreements without spreadsheets','Inventario y responsivas sin hojas de cálculo'),
-  p:T('Device records and signed delivery and return agreements lived in separate places and drifted out of date.','Los registros de equipos y las responsivas firmadas de entrega y devolución vivían en lugares distintos y se desactualizaban.'),
-  s:T('New devices are registered in Snipe-IT through its API, and the delivery or return agreement is sent for e-signature automatically and linked back to the asset.','Los equipos nuevos se registran en Snipe-IT vía su API, y la responsiva de entrega o devolución se envía a firma electrónica automáticamente y se liga al activo.'),
-  stack:['Snipe-IT API','DocuSign API','Python','PowerShell'],
-  flow:[[T('Device received','Equipo recibido'),T('Serial number','Número de serie')],[T('Asset created','Activo creado'),'Snipe-IT'],[T('Agreement sent','Responsiva enviada'),'DocuSign'],[T('Signed copy linked','Copia firmada ligada'),'Snipe-IT']],
-  r:T('One source of truth','Una sola fuente de verdad'),rl:T('goal. Work in progress.','objetivo. En desarrollo.')}
+const row=(when,title,desc,tags,extra='')=>`<div class="row"><div class="when">${when}</div><div class="what"><b>${title}</b>${desc?`<p>${desc}</p>`:''}${tags?`<div class="tags">${tags.join(' • ')}</div>`:''}${extra}</div></div>`;
+const work=[
+ [T('2022 – present','2022 – hoy'),T('IT Support Technician III – Global communications company','IT Support Technician III – Empresa global de comunicaciones'),
+  T('Remote support for 1,000+ managed laptops and phones across North America and Latin America: enrollment, compliance, access and the full device lifecycle. 80+ tickets a month.','Soporte remoto a más de 1,000 laptops y teléfonos administrados en Norteamérica y Latinoamérica: inscripción, cumplimiento, accesos y ciclo de vida completo del equipo. Más de 80 tickets al mes.'),
+  ['Intune','Jamf Pro','Iru (Kandji)','Entra ID','Jira']],
+ [T('Ongoing','Actual'),T('IT Support – Freelance','Soporte TI – Freelance'),
+  T('Remote and on-site support for small businesses: workstations, Microsoft 365, networks and hardware.','Soporte remoto y en sitio para pequeñas empresas: equipos, Microsoft 365, redes y hardware.'),
+  ['Microsoft 365','Windows','Networking']],
+ ['2020 – 2022',T('Technical Support – Totalplay','Soporte técnico – Totalplay'),
+  T('Phone and chat support for internet, telephony and TV, with ticket follow-up and escalations.','Soporte por teléfono y chat de internet, telefonía y TV, con seguimiento de tickets y escalaciones.'),null],
+ ['2019 – 2020',T('Technical Support Specialist – Laptown','Especialista de soporte técnico – Laptown'),
+  T('Hardware and software repair for computers, phones, printers and CCTV systems; branch inventory and vendors.','Reparación de hardware y software de computadoras, teléfonos, impresoras y CCTV; inventario y proveedores de sucursal.'),null]
 ];
-document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case">
- <div><span class="tag">${c.tag}</span><h3>${c.t}</h3>
-  <dl><dt>${T('Problem','Problema')}</dt><dd>${c.p}</dd><dt>${T('Solution','Solución')}</dt><dd>${c.s}</dd></dl>
-  <div class="stack">${c.stack.map(s=>`<span>${s}</span>`).join('')}</div>
-  <p class="repo">${T('Repository in preparation','Repositorio en preparación')} · github.com/TonyCr99</p></div>
- <div><div class="flow">${c.flow.map((f,i)=>`<div class="step"><i>${i+1}</i><div><b>${f[0]}</b><small>${f[1]}</small></div></div>`).join('')}</div>
-  <div class="result"><strong>${c.r}</strong><small>${c.rl}</small></div></div>
-</article>`).join('');
-const skills=[
- [T('Endpoint management','Gestión de endpoints'),'Intune, Windows Autopilot, Jamf Pro, Iru (Kandji), JumpCloud, Company Portal'],
- [T('Identity and access','Identidad y acceso'),'Entra ID, Active Directory, Microsoft 365, SSO, MFA'],
- [T('Automation','Automatización'),'PowerShell, Python, Bash, Microsoft Graph, REST APIs, Azure Functions, Playwright'],
- [T('Support and ITSM','Soporte e ITSM'),T('Windows, macOS, VPN, hardware, Jira, Confluence, SLAs, asset management','Windows, macOS, VPN, hardware, Jira, Confluence, SLAs, gestión de activos')]
+document.getElementById('work').innerHTML=work.map(w=>row(...w)).join('');
+const labs=[
+ {w:T('Prototype','Prototipo'),t:T('IT Procurement Automation','Automatización de compras de TI'),
+  d:T('Turns an approved laptop request into a quote and purchase order without copying data by hand.','Convierte una solicitud de laptop aprobada en cotización y orden de compra sin copiar datos a mano.'),
+  tags:['Python','Jira API','NetSuite API','Playwright'],
+  p:T('Every request meant copying fields between the ticketing system and the ERP.','Cada solicitud implicaba copiar campos entre el sistema de tickets y el ERP.'),
+  steps:[T('Approved ticket','Ticket aprobado'),T('Validate fields','Validar campos'),T('Quote + PO via API','Cotización + OC vía API'),T('Browser steps','Pasos en navegador'),T('Ticket updated','Ticket actualizado')],
+  r:T('~40 → ~5 min per request (estimated)','~40 → ~5 min por solicitud (estimado)')},
+ {w:T('Proposal','Propuesta'),t:T('Zero-Touch Laptop Provisioning','Laptops listas sin tocar'),
+  d:T('Laptops ship sealed and set themselves up for staff in places with no local IT.','Las laptops llegan selladas y se configuran solas para personal en lugares sin TI local.'),
+  tags:['Autopilot','Intune','Azure Functions','Microsoft Graph'],
+  p:T('New hires waited for a technician or a pre-configured laptop.','Las nuevas contrataciones esperaban a un técnico o una laptop preconfigurada.'),
+  steps:[T('Sealed laptop','Laptop sellada'),T('Autopilot','Autopilot'),T('Graph assigns user and apps','Graph asigna usuario y apps'),T('Intune policies','Políticas de Intune'),T('Ready','Lista')],
+  r:T('Same-day setup (target, to be tested in a demo tenant)','Configuración el mismo día (meta, se probará en tenant de prueba)')},
+ {w:T('In progress','En curso'),t:T('Asset Inventory Automation','Automatización de inventario'),
+  d:T('Registers devices and sends delivery and return agreements for e-signature automatically.','Registra equipos y envía responsivas de entrega y devolución a firma electrónica automáticamente.'),
+  tags:['Snipe-IT API','DocuSign API','Python'],
+  p:T('Device records and signed agreements lived in separate places and drifted apart.','Los registros de equipos y las responsivas firmadas vivían separados y se desactualizaban.'),
+  steps:[T('Device received','Equipo recibido'),T('Asset in Snipe-IT','Activo en Snipe-IT'),T('Agreement sent','Responsiva enviada'),T('Signed copy linked','Copia firmada ligada')],
+  r:T('One source of truth (goal)','Una sola fuente de verdad (objetivo)')}
 ];
-document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('labs').innerHTML=labs.map(l=>row(l.w,l.t,l.d,l.tags,
+ `<details><summary>${T('Case study','Caso de estudio')}</summary><dl class="case"><dt>${T('Problem','Problema')}</dt><dd>${l.p}</dd><dt>${T('How it works','Cómo funciona')}</dt><dd><ol class="steps">${l.steps.map(s=>`<li>${s}</li>`).join('')}</ol></dd><dt>${T('Result','Resultado')}</dt><dd class="est">${l.r}</dd><dt>${T('Code','Código')}</dt><dd>${T('Repository in preparation','Repositorio en preparación')}</dd></dl></details>`)).join('');
+const certs=[
+ ['2027',`MD-102 · Endpoint Administrator <span class="badge">${T('in progress','en curso')}</span>`],
+ [T('Certified','Certificado'),'AZ-900 · Azure Fundamentals'],
+ [T('Course','Curso'),T('IT Service Management (ITSM)','Gestión de servicios de TI (ITSM)')]
+];
+document.getElementById('certs').innerHTML=certs.map(c=>row(c[0],c[1])).join('');
 const svc=[
- [T('Help desk, remote and on-site','Help desk remoto y en sitio'),T('Computer setup, Microsoft 365, email, printers and everyday troubleshooting.','Configuración de equipos, Microsoft 365, correo, impresoras y soporte del día a día.')],
- [T('Security cameras and basic networks','Cámaras de seguridad y redes básicas'),T('Maintenance of CCTV systems, Wi-Fi, routers and small office cabling.','Mantenimiento de sistemas CCTV, Wi-Fi, routers y cableado de oficinas pequeñas.')],
- [T('Basic website maintenance','Mantenimiento básico de sitios web'),T('Updates, hosting and domain migrations, backups and small content changes.','Actualizaciones, migración de hosting y dominio, respaldos y cambios menores de contenido.')]
+ [T('Remote · On-site','Remoto · En sitio'),T('Help desk','Help desk'),T('Computer setup, Microsoft 365, email, printers and everyday issues.','Configuración de equipos, Microsoft 365, correo, impresoras y problemas del día a día.')],
+ [T('On-site','En sitio'),T('Security cameras and basic networks','Cámaras de seguridad y redes básicas'),T('CCTV maintenance, Wi-Fi, routers and small office cabling.','Mantenimiento de CCTV, Wi-Fi, routers y cableado de oficinas pequeñas.')],
+ [T('Remote','Remoto'),T('Basic website maintenance','Mantenimiento básico de sitios web'),T('Updates, hosting and domain migrations, backups and small changes.','Actualizaciones, migración de hosting y dominio, respaldos y cambios menores.')]
 ];
-document.getElementById('svcgrid').innerHTML=svc.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('svc').innerHTML=svc.map(s=>row(...s)).join('');
 const set=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;
  for(const x of['en','es'])document.getElementById('b-'+x).setAttribute('aria-pressed',x===l);
  try{localStorage.setItem('lang',l)}catch(e){}};
 document.getElementById('b-en').onclick=()=>set('en');document.getElementById('b-es').onclick=()=>set('es');
-let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
-if(saved==='es'||saved==='en')set(saved);
+let s=null;try{s=localStorage.getItem('lang')}catch(e){}
+if(s==='es'||s==='en')set(s);else if((navigator.language||'').startsWith('es'))set('es');
 }
 </script>
 </body>
