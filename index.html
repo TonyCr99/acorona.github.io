@@ -13,58 +13,56 @@
 <meta property="og:url" content="https://acorona.net/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Rubik+Dirt&family=Montserrat:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#2D2524;--card:#413B38;--ink:#E3E8E2;--mute:#BDB7B0;--dim:#9A8C88;--line:#4A403D;--acc:#B898B2;--acc2:#C0A3AF;--yel:#CCBB51}
+:root{color-scheme:light;--bg:#2D2524;--lila:#B898B2;--lila2:#C0A3AF;--ink:#2D2524;--mute:#3a302e;--dim:#4a3e3b;--line:rgba(45,37,36,.28);--hueso:#E3E8E2;--naranja:#BB4706}
 *{box-sizing:border-box;min-width:0}
 html[data-lang=en] .es,html[data-lang=es] .en{display:none}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
-.top{position:fixed;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;z-index:2;pointer-events:none}
-.top>*{pointer-events:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+.top{max-width:760px;margin:0 auto;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;background:var(--bg)}
 .mark{display:block;line-height:0}.mark img{width:64px;height:auto;display:block}
-.lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{font:600 13px Montserrat,sans-serif;border:0;background:none;color:var(--mute);min-width:44px;min-height:34px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-main{max-width:620px;margin:0 auto;padding:112px 20px 80px}
-header{display:flex;align-items:center;gap:22px;margin-bottom:56px}
-.facts{display:flex;flex-wrap:wrap;gap:14px 36px;margin:-20px 0 56px}
-.facts b{display:block;font:500 44px/1 "Bodoni Moda",serif;color:var(--acc)}
-.facts b i{font:600 .55em Montserrat,sans-serif;vertical-align:.6em;margin-left:2px}
-.facts span{font-size:13px;color:var(--dim)}
-header img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#1a1a1a;flex:none;box-shadow:0 0 0 3px var(--acc)}
-h1,h2{font-family:"Archivo Black",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
-h1{font:500 clamp(36px,7vw,48px)/1 "Bodoni Moda",serif;text-transform:none;letter-spacing:-.01em;margin:0}
-.role{color:var(--mute);margin-top:4px}
-h2{font-size:20px;line-height:1;margin:0 0 24px;color:var(--acc)}
-section{margin-bottom:56px}
+.lang{display:flex;border:1px solid #6D5D5A;border-radius:999px;overflow:hidden}
+.lang button{font:600 13px Montserrat,sans-serif;border:0;background:none;color:var(--lila2);min-width:44px;min-height:34px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--lila);color:var(--ink)}
+.lang button:focus-visible{outline-color:var(--lila)}
+main{max-width:760px;margin:0 auto;padding:0 28px 72px;background:var(--lila);overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:end;gap:8px;border-bottom:3px solid var(--ink);margin:0 -28px 40px;padding:44px 28px 0}
+.hero .txt{padding-bottom:34px}
+.role{font-weight:600;font-size:13px;letter-spacing:.45em;text-transform:uppercase;margin-bottom:14px}
+h1{font:400 clamp(52px,11vw,96px)/.88 "Rubik Dirt",sans-serif;margin:0;color:var(--ink);text-transform:uppercase}
+.hero img{width:100%;height:auto;display:block;margin-bottom:-1px}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 0 52px}
+.facts b{display:block;font:500 64px/1 "Bodoni Moda",serif;color:var(--ink)}
+.facts b i{font:600 .4em Montserrat,sans-serif;font-style:normal;vertical-align:1.1em;margin-left:2px}
+.facts span{font-size:13px;font-weight:600;color:var(--dim)}
+h2{font:400 22px/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:0 0 24px;color:var(--ink)}
+section{margin-bottom:52px}
 p{margin:0;color:var(--mute)}
-.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;margin-bottom:30px}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;margin-bottom:28px}
 .row:last-child{margin-bottom:0}
-.when{color:var(--dim)}
-.what b{font-weight:600;display:block;margin-bottom:4px}
+.when{color:var(--dim);font-weight:600;font-size:14px}
+.what b{font-weight:700;display:block;margin-bottom:4px}
 .what p{margin-bottom:8px}
-.tags{color:var(--dim);font-size:14px}
-.badge{display:inline-block;font-size:12px;color:var(--yel);border:1px solid var(--yel);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
-details{margin-top:8px}
-summary{cursor:pointer;color:var(--ink);font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.tags{color:var(--dim);font-size:14px;font-weight:500}
+.badge{display:inline-block;font-size:12px;color:var(--lila);background:var(--ink);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px;font-weight:600}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--dim)}
+summary::after{content:"+"}
 details[open] summary::after{content:"–"}
-.case{border-left:1px solid var(--line);padding:6px 0 4px 16px;margin-top:6px;font-size:14px}
-.case dt{color:var(--ink);margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
+.case{border-left:3px solid var(--ink);padding:4px 0 4px 16px;margin-top:4px;font-size:14px}
+.case dt{font-weight:700;margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
 .steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.steps li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:var(--mute)}
-.steps li+li::before{content:"→";color:var(--dim);margin:0 6px 0 -2px}
-.est{color:var(--acc)}
-.links .row{margin-bottom:14px}
-.links a{text-decoration:none;border-bottom:1px solid var(--acc)}
-.links a:hover{color:var(--acc)}
-.links a::after{content:" ↗";color:var(--dim)}
-footer{color:var(--dim);font-size:13px;margin-top:72px}
-@media(max-width:520px){header{flex-direction:column;align-items:flex-start;gap:16px}.row{grid-template-columns:1fr}.when{font-size:14px}}
+.steps li{background:var(--ink);color:var(--hueso);border-radius:4px;padding:3px 9px}
+.est{font-weight:700;color:var(--ink)}
+.links .row{margin-bottom:12px}
+.links a{text-decoration:none;font-weight:600;border-bottom:2px solid var(--ink)}
+.links a::after{content:" ↗"}
+footer{max-width:760px;margin:0 auto;padding:18px 28px 40px;color:var(--lila2);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{grid-template-columns:1fr;margin:0 -18px 36px;padding:28px 18px 0}.hero .txt{padding-bottom:4px}.hero img{width:72%;justify-self:end}.role{letter-spacing:.3em;font-size:11px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -75,12 +73,12 @@ footer{color:var(--dim);font-size:13px;margin-top:72px}
 </div>
 
 <main>
-<header>
-  <img src="foto.jpg" width="720" height="720" alt="Joaquín Corona">
-  <div>
-    <h1>Joaquín Corona</h1>
+<header class="hero">
+  <div class="txt">
     <div class="role">IT Engineer</div>
+    <h1>Joaquín<br>Corona</h1>
   </div>
+  <img src="foto-recorte.webp" width="640" height="626" alt="Joaquín Corona">
 </header>
 
 <div class="facts">
@@ -123,8 +121,8 @@ footer{color:var(--dim);font-size:13px;margin-top:72px}
   <div class="row"><div class="when">CV</div><div><a href="cv.pdf" target="_blank" rel="noopener">PDF</a></div></div>
 </section>
 
-<footer>© 2026 Joaquín Corona · <span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></footer>
 </main>
+<footer>© 2026 Joaquín Corona · <span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></footer>
 
 <script>
 {
