@@ -11,40 +11,44 @@
 <meta property="og:description" content="IT Support Specialist focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <meta property="og:image" content="https://acorona.net/foto.jpg">
 <meta property="og:url" content="https://acorona.net/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%235fc3c9'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%230a0a0a'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0a0a;--ink:#f2f2f2;--mute:#9a9a9a;--dim:#6b6b6b;--line:#1f1f1f;--acc:#5fc3c9}
+:root{color-scheme:dark;--bg:#2D2524;--card:#413B38;--ink:#E3E8E2;--mute:#BDB7B0;--dim:#9A8C88;--line:#4A403D;--acc:#B898B2;--acc2:#C0A3AF;--yel:#CCBB51}
 *{box-sizing:border-box;min-width:0}
 html[data-lang=en] .es,html[data-lang=es] .en{display:none}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
 .top{position:fixed;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;z-index:2;pointer-events:none}
 .top>*{pointer-events:auto}
-.mark{display:grid;grid-template-columns:repeat(3,9px);gap:2px;text-decoration:none}
-.mark i{width:9px;height:9px;border-radius:2px;background:var(--acc)}
-.mark i:nth-child(2n){background:#2f8f95}.mark i:nth-child(3n){background:#d7f0f1}.mark i:nth-child(5){border-radius:50%}
-.lang{display:flex;background:#151515;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{font:500 13px Inter,sans-serif;border:0;background:none;color:var(--mute);min-width:44px;min-height:34px;cursor:pointer}
+.mark{display:block;line-height:0}.mark img{width:64px;height:auto;display:block}
+.lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:600 13px Montserrat,sans-serif;border:0;background:none;color:var(--mute);min-width:44px;min-height:34px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 main{max-width:620px;margin:0 auto;padding:112px 20px 80px}
 header{display:flex;align-items:center;gap:22px;margin-bottom:56px}
-header img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#1a1a1a;flex:none;box-shadow:0 0 0 1px #262626}
-h1{font-size:24px;font-weight:500;margin:0;line-height:1.2}
+.facts{display:flex;flex-wrap:wrap;gap:14px 36px;margin:-20px 0 56px}
+.facts b{display:block;font:500 44px/1 "Bodoni Moda",serif;color:var(--acc)}
+.facts b i{font:600 .55em Montserrat,sans-serif;vertical-align:.6em;margin-left:2px}
+.facts span{font-size:13px;color:var(--dim)}
+header img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#1a1a1a;flex:none;box-shadow:0 0 0 3px var(--acc)}
+h1,h2{font-family:"Archivo Black",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+h1{filter:url(#rough)}
+h1{font-size:clamp(30px,6vw,40px);margin:0;line-height:.95}
 .role{color:var(--mute);margin-top:4px}
-h2{font-size:15px;font-weight:500;margin:0 0 22px}
+h2{font-size:20px;line-height:1;margin:0 0 24px;color:var(--acc)}
 section{margin-bottom:56px}
 p{margin:0;color:var(--mute)}
 .row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;margin-bottom:30px}
 .row:last-child{margin-bottom:0}
 .when{color:var(--dim)}
-.what b{font-weight:500;display:block;margin-bottom:4px}
+.what b{font-weight:600;display:block;margin-bottom:4px}
 .what p{margin-bottom:8px}
 .tags{color:var(--dim);font-size:14px}
-.badge{display:inline-block;font-size:12px;color:var(--acc);border:1px solid #1f4c4f;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.badge{display:inline-block;font-size:12px;color:var(--yel);border:1px solid var(--yel);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
 details{margin-top:8px}
 summary{cursor:pointer;color:var(--ink);font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:32px}
 summary::-webkit-details-marker{display:none}
@@ -53,12 +57,12 @@ details[open] summary::after{content:"–"}
 .case{border-left:1px solid var(--line);padding:6px 0 4px 16px;margin-top:6px;font-size:14px}
 .case dt{color:var(--ink);margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
 .steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.steps li{background:#141414;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:var(--mute)}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:var(--mute)}
 .steps li+li::before{content:"→";color:var(--dim);margin:0 6px 0 -2px}
 .est{color:var(--acc)}
 .links .row{margin-bottom:14px}
-.links a{text-decoration:none;border-bottom:1px solid #333}
-.links a:hover{border-color:var(--ink)}
+.links a{text-decoration:none;border-bottom:1px solid var(--acc)}
+.links a:hover{color:var(--acc)}
 .links a::after{content:" ↗";color:var(--dim)}
 footer{color:var(--dim);font-size:13px;margin-top:72px}
 @media(max-width:520px){header{flex-direction:column;align-items:flex-start;gap:16px}.row{grid-template-columns:1fr}.when{font-size:14px}}
@@ -66,8 +70,9 @@ footer{color:var(--dim);font-size:13px;margin-top:72px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="4" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="21" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -22 0 0 0 15.6" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg>
 <div class="top">
-  <a class="mark" href="#" aria-label="acorona.net"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></a>
+  <a class="mark" href="#" aria-label="acorona.net"><img src="assets/logo.svg" width="64" height="43" alt="acorona.net"></a>
   <div class="lang" role="group" aria-label="Language / Idioma"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
 </div>
 
@@ -79,6 +84,12 @@ footer{color:var(--dim);font-size:13px;margin-top:72px}
     <div class="role">IT Support Specialist · Endpoint Management</div>
   </div>
 </header>
+
+<div class="facts">
+  <div><b>10</b><span class="en">years in IT</span><span class="es">años en TI</span></div>
+  <div><b>1,000<i>+</i></b><span class="en">devices supported</span><span class="es">equipos soportados</span></div>
+  <div><b>80<i>+</i></b><span class="en">tickets a month</span><span class="es">tickets al mes</span></div>
+</div>
 
 <section>
   <h2><span class="en">About</span><span class="es">Sobre mí</span></h2>
