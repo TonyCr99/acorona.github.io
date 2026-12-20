@@ -1,14 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joaquín Corona · IT Engineer</title>
-<!-- Temporary: the home page is being built. Until then, send visitors to the CV section. -->
-<meta http-equiv="refresh" content="0; url=cv/">
-<link rel="canonical" href="https://acorona.net/cv/">
+<meta name="description" content="IT Engineer in Mexico City: IT support, endpoint management and automation for remote teams.">
+<link rel="canonical" href="https://acorona.net/">
+<meta property="og:title" content="Joaquín Corona · IT Engineer">
+<meta property="og:description" content="IT Engineer in Mexico City: IT support, endpoint management and automation for remote teams.">
+<meta property="og:image" content="https://acorona.net/foto.jpg">
+<meta property="og:url" content="https://acorona.net/">
 <meta name="theme-color" content="#171619">
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#171619;color:#F0ECE5;font:16px system-ui,sans-serif}a{color:#F2E635}</style>
+<script>
+/* Theme: saved choice, else system preference. Runs before paint to avoid a flash. */
+(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.dataset.theme=t;})();
+</script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* ===== Home: one-screen cover (headline left, cover media right) ===== */
+.home{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(28px,5vw,72px);padding-block:clamp(40px,7vw,96px)}
+.kicker{display:inline-block;color:var(--ink);background:var(--yellow);padding:3px 8px}
+.home h1{margin:18px 0 0;font:400 clamp(64px,9.6vw,148px)/.9 var(--display);text-transform:uppercase;letter-spacing:-.01em;padding-top:.1em;
+  -webkit-mask:var(--grain),linear-gradient(#000,#000);-webkit-mask-composite:source-out;mask:var(--grain) exclude,linear-gradient(#000,#000)}
+.home h1 span span{display:block}
+.home h1 .hl{color:var(--yellow)}
+.sub{max-width:31em;color:var(--soft);font-size:clamp(17px,1.6vw,21px);margin:24px 0 34px}
+.sub strong{color:var(--white);font-weight:600}
+
+/* Cover media slot. Today it shows foto.jpg as a stand-in.
+   For the glitch loop, replace the <img> with:
+   <video autoplay muted loop playsinline preload="metadata" poster="assets/cover-poster.webp">
+     <source src="assets/cover.webm" type="video/webm">
+     <source src="assets/cover.mp4" type="video/mp4">
+   </video>
+   Keep the 4:5 ratio (e.g. 800×1000). */
+.media{position:relative;margin:0;justify-self:end;width:min(100%,460px)}
+.media::before{content:"";position:absolute;z-index:-1;left:-30px;bottom:-30px;width:60%;height:50%;background:var(--dots);opacity:.7}
+.media .frame{position:relative;overflow:hidden;background:var(--char);box-shadow:18px 18px 0 var(--char);aspect-ratio:4/5}
+.media img,.media video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 8%;filter:contrast(1.06) saturate(.88)}
+.media .frame::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.4;mix-blend-mode:overlay;pointer-events:none}
+.media figcaption{position:absolute;right:-8px;top:22px;writing-mode:vertical-rl;transform:rotate(180deg);background:var(--char);color:var(--soft);padding:8px 5px}
+.media .tape{position:absolute;left:-18%;right:-10%;bottom:7%;transform:rotate(-6deg);justify-content:center}
+@media(prefers-reduced-motion:reduce){.media video{display:none}}
+@media(max-width:860px){
+  .home{grid-template-columns:1fr}
+  .media{justify-self:center;width:min(84%,400px);margin-bottom:24px}
+}
+</style>
 </head>
-<body><p><a href="cv/">Joaquín Corona · CV →</a></p></body>
+<body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="es">Ir al contenido</span></a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo-light.svg" width="52" height="35" alt=""><span>acorona.net</span></a>
+    <nav aria-label="Main"><ul class="menu"><li><a href="cv/"><span class="en">CV</span><span class="es">CV</span></a></li><li><a href="about/"><span class="en">About me</span><span class="es">Sobre mí</span></a></li><li><a href="projects/"><span class="en">Projects</span><span class="es">Proyectos</span></a></li><li><a href="contact/"><span class="en">Contact</span><span class="es">Contacto</span></a></li></ul></nav>
+    <div class="controls">
+      <button class="theme" id="b-theme" type="button" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="sr"><span class="en">Light mode</span><span class="es">Modo claro</span></span></button>
+      <div class="lang" role="group" aria-label="Language / Idioma"><button id="b-en" type="button" aria-pressed="true">EN</button><button id="b-es" type="button" aria-pressed="false">ES</button></div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap home">
+  <div class="copy">
+    <span class="kicker mono"><span class="en">IT Engineer · Mexico City · Remote</span><span class="es">IT Engineer · CDMX · Remoto</span></span>
+    <h1><span class="en"><span>Tech that</span><span class="hl">just works.</span></span><span class="es"><span>Tecnología</span><span class="hl">que funciona.</span></span></h1>
+    <p class="sub"><span class="en">I keep people and their devices working: <strong>IT support, endpoint management and automation</strong> for remote teams.</span><span class="es">Mantengo a las personas y sus equipos funcionando: <strong>soporte de TI, administración de dispositivos y automatización</strong> para equipos remotos.</span></p>
+    <a class="btn" href="cv/"><span class="en">Read my CV</span><span class="es">Ver mi CV</span></a>
+  </div>
+  <figure class="media">
+    <div class="frame"><img src="foto.jpg" width="768" height="1152" alt="Portrait of Joaquín Corona"></div>
+    <div class="tape" aria-hidden="true"><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i></div>
+    <figcaption class="mono">acorona.net · Vol. 01</figcaption>
+  </figure>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap mono">
+    <span>© 2026 Joaquín Corona · <span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></span>
+    <ul>
+      <li><a href="mailto:hola@acorona.net">hola@acorona.net</a></li>
+      <li><a href="https://www.linkedin.com/in/jcoroa">LinkedIn ↗</a></li>
+      <li><a href="https://github.com/TonyCr99">GitHub ↗</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
 </html>
