@@ -29,12 +29,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .lang button[aria-pressed=true]{background:var(--lila);color:var(--ink)}
 .lang button:focus-visible{outline-color:var(--lila)}
 main{max-width:760px;margin:0 auto;padding:0 28px 72px;background:var(--lila);overflow:hidden}
-.hero{position:relative;min-height:440px;border-bottom:3px solid var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .14 0 0 0 0 .14 0 0 0 -2.2 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#B898B2 0%,#A08396 30%,#6D5D5A 62%,#413B38 82%,#2D2524 100%);margin:0 -28px 40px;padding:44px 28px 0;display:flex;flex-direction:column;justify-content:flex-end}
-.hero img{position:absolute;right:34px;top:26px;width:min(340px,48%);height:auto;display:block;z-index:1;transform:rotate(-3deg);filter:drop-shadow(5px 7px 0 rgba(45,37,36,.55))}
-.hero .txt{position:relative;z-index:2;padding-bottom:10px}
-.hero .role{position:absolute;top:48px;left:24px;z-index:2}
-.role{font-weight:700;font-size:13px;letter-spacing:.4em;text-transform:uppercase;background:var(--amarillo);color:var(--ink);padding:6px 10px 6px 14px;transform:rotate(-2deg);box-shadow:2px 3px 0 rgba(45,37,36,.35)}
-h1{font:400 clamp(54px,12.5vw,100px)/.86 "Rubik Dirt",sans-serif;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-.01em}
+.hero{position:relative;border-bottom:3px solid var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .14 0 0 0 0 .14 0 0 0 -2.2 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#B898B2 0%,#A08396 30%,#6D5D5A 62%,#413B38 82%,#2D2524 100%);margin:0 -28px 40px;padding:26px 22px 22px 36px;display:grid;grid-template-columns:minmax(0,1fr) 44%;align-items:center;gap:10px}
+.hero img{width:100%;height:auto;display:block;transform:rotate(-2deg);filter:drop-shadow(4px 6px 0 rgba(45,37,36,.45))}
+.hero .txt{display:flex;flex-direction:column;align-items:flex-start;gap:30px}
+.hero .role{margin-left:12%;transform:rotate(-8deg)}
+.role{font-weight:700;font-size:13px;letter-spacing:.4em;text-transform:uppercase;background:var(--amarillo);color:var(--ink);padding:6px 10px 6px 14px;box-shadow:2px 3px 0 rgba(45,37,36,.35)}
+h1{font:400 clamp(34px,8.4vw,74px)/.9 "Rubik Dirt",sans-serif;margin:0;color:var(--hueso);text-transform:uppercase;letter-spacing:-.01em}
 .facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 0 52px}
 .facts b{display:block;font:500 64px/1 "Bodoni Moda",serif;color:var(--oxido)}
 .facts b i{font:600 .45em Montserrat,sans-serif;font-style:normal;vertical-align:.95em;margin-right:3px;color:var(--acento)}
@@ -63,7 +63,7 @@ details[open] summary::after{content:"–"}
 .links a{text-decoration:none;font-weight:600;border-bottom:3px solid var(--acento)}
 .links a::after{content:" ↗"}
 footer{max-width:760px;margin:0 auto;padding:18px 28px 40px;color:var(--lila2);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
-@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{min-height:470px;margin:0 -18px 36px;padding:24px 18px 0}.hero .role{top:22px;left:14px}.hero img{width:76%;right:12px;top:72px}.role{letter-spacing:.3em;font-size:11px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
+@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{margin:0 -18px 36px;padding:20px 12px 18px 18px;grid-template-columns:minmax(0,1fr) 42%;gap:6px}.hero .txt{gap:18px}.hero .role{margin-left:4%}.role{letter-spacing:.3em;font-size:11px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -75,9 +75,9 @@ footer{max-width:760px;margin:0 auto;padding:18px 28px 40px;color:var(--lila2);f
 
 <main>
 <header class="hero">
-  <div class="role">IT Engineer</div>
   <div class="txt">
     <h1>Joaquín<br>Corona</h1>
+    <div class="role">IT Engineer</div>
   </div>
   <img src="foto-recorte.webp" width="640" height="626" alt="Joaquín Corona">
 </header>
