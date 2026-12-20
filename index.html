@@ -4,146 +4,286 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joaquín Corona · IT Engineer</title>
-<meta name="claude:search" content="Minimal dark one-column personal site for an IT support and endpoint management professional. Visitors read a short bio, work experience with years and tools, lab projects with expandable details, certifications, freelance services and contact links, in English or Spanish. Looks like a compact online resume or developer homepage.">
+<meta name="claude:search" content="Bilingual personal portfolio of an IT engineer with an alternative rock magazine and industrial look. Visitors read about his experience, statistics, lab projects with expandable case studies, certifications, freelance services and contact links. Dark charcoal page with off-white condensed type, acid yellow accents, caution tape and halftone print textures, like an underground music poster.">
 <meta name="description" content="IT Engineer focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <link rel="canonical" href="https://acorona.net/">
 <meta property="og:title" content="Joaquín Corona · IT Engineer">
 <meta property="og:description" content="IT Engineer focused on endpoint management (Intune, Autopilot, Jamf) and automation with PowerShell and Python.">
 <meta property="og:image" content="https://acorona.net/foto.jpg">
 <meta property="og:url" content="https://acorona.net/">
+<meta name="theme-color" content="#171619">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Rubik+Dirt&family=Montserrat:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--amarillo:#CCBB51;--oxido:#64160A;--bg:#2D2524;--lila:#AA8AA4;--lila2:#C0A3AF;--ink:#2D2524;--mute:#F4F1F2;--dim:#EFE7EC;--line:rgba(45,37,36,.28);--hueso:#E3E8E2;--acento:#CCBB51}
+:root{
+  color-scheme:dark;
+  --bg:#171619;--bg2:#252127;--violet:#554052;--yellow:#F2E635;
+  --text:#F0ECE5;--muted:#B8B1B7;--line:#3a333b;--ink:#111013;
+  --display:Anton,"Arial Narrow",Impact,sans-serif;
+  --sans:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1120px;--gut:clamp(18px,4vw,40px);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 -.18'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --halftone:radial-gradient(circle,var(--yellow) 1.2px,transparent 1.6px) 0 0/9px 9px;
+  --stripes:repeating-linear-gradient(-45deg,var(--ink) 0 10px,var(--yellow) 10px 20px);
+}
 *{box-sizing:border-box;min-width:0}
 html[data-lang=en] .es,html[data-lang=es] .en{display:none}
-html{scroll-behavior:smooth;background:var(--bg)}
-body{margin:0;background:var(--bg);color:#fff;font:15px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;background:var(--grain);opacity:.35;pointer-events:none;z-index:50;mix-blend-mode:overlay}
 a{color:inherit}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
-.top{max-width:760px;margin:0 auto;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;background:var(--bg)}
-.mark{display:block;line-height:0}.mark img{width:64px;height:auto;display:block}
-.lang{display:flex;border:1px solid #6D5D5A;border-radius:999px;overflow:hidden}
-.lang button{font:600 13px Montserrat,sans-serif;border:0;background:none;color:var(--lila2);min-width:44px;min-height:34px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--lila);color:var(--ink)}
-.lang button:focus-visible{outline-color:var(--lila)}
-main{max-width:760px;margin:0 auto;padding:0 28px 72px;background:var(--lila);overflow:hidden}
-.hero{position:relative;border-bottom:3px solid var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .14 0 0 0 0 .14 0 0 0 -2.2 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#AA8AA4 0%,#A08396 30%,#6D5D5A 62%,#413B38 82%,#2D2524 100%);margin:0 -28px 40px;padding:26px 0 0 36px;display:grid;grid-template-columns:minmax(0,1fr) 46%;align-items:end;gap:10px}
-.hero img{width:100%;height:auto;display:block;align-self:end;margin-bottom:-1px}
-.hero .txt{display:flex;flex-direction:column;align-items:flex-start;gap:34px;align-self:center;padding:8px 0 26px}
-.role{position:relative;font:400 15px/1 "Archivo Black",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#111;padding:11px 46px;background:linear-gradient(#111,#111) top/100% 3px no-repeat,linear-gradient(#111,#111) bottom/100% 3px no-repeat,var(--amarillo);box-shadow:2px 4px 0 rgba(20,16,15,.35);white-space:nowrap}
-.role::before,.role::after{content:"";position:absolute;top:3px;bottom:3px;width:30px;background:repeating-linear-gradient(-45deg,#111 0 7px,var(--amarillo) 7px 14px)}
-.role::before{left:0}.role::after{right:0}
-.hero .role{margin-left:8%;transform:rotate(-7deg)}
-h1{font:400 clamp(34px,8.4vw,74px)/.9 "Rubik Dirt",sans-serif;margin:0;color:var(--hueso);text-transform:uppercase;letter-spacing:-.01em}
-.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 0 52px}
-.facts b{display:block;font:500 64px/1 "Bodoni Moda",serif;color:#fff}
-.facts b i{font:600 .45em Montserrat,sans-serif;font-style:normal;vertical-align:.95em;margin-right:3px;color:var(--acento)}
-.facts span{font-size:13px;font-weight:600;color:#fff;display:block;max-width:12em;line-height:1.35;margin-top:4px}
-h2{font:400 22px/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:0 0 24px;color:var(--ink);display:inline-block;padding-bottom:6px;border-bottom:5px solid var(--acento)}
-section{margin-bottom:52px}
-p{margin:0;color:var(--mute)}
-.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;margin-bottom:28px}
-.row:last-child{margin-bottom:0}
-.when{color:var(--dim);font-weight:600;font-size:14px}
-.what b{font-weight:700;display:block;margin-bottom:4px}
-.what p{margin-bottom:8px}
-.tags{color:var(--dim);font-size:14px;font-weight:500}
-.badge{display:inline-block;font-size:12px;color:var(--ink);background:var(--amarillo);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px;font-weight:600}
-details{margin-top:6px}
-summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.mono{font:600 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:16px;border-bottom:1px solid var(--line)}
+.top .mark{line-height:0}.top .mark img{width:58px;height:auto}
+.top nav{display:flex;gap:22px;margin-left:auto}
+.top nav a{text-decoration:none;color:var(--muted)}.top nav a:hover{color:var(--yellow)}
+.lang{display:flex;border:2px solid var(--text)}
+.lang button{font:600 13px var(--mono);border:0;background:none;color:var(--text);min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--yellow);color:var(--ink)}
+@media(max-width:820px){.top nav{display:none}}
+
+/* hero */
+.hero{position:relative;padding-block:clamp(28px,5vw,56px) 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:end;gap:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);margin-bottom:18px}
+.hero-meta b{color:var(--yellow);font-weight:600}
+.name{font:400 clamp(72px,13.5vw,178px)/.9 var(--display);text-transform:uppercase;margin:0;letter-spacing:-.01em;position:relative;z-index:3;padding-top:.08em;
+  -webkit-mask:var(--grain),linear-gradient(#000,#000);-webkit-mask-composite:source-out;mask:var(--grain) exclude,linear-gradient(#000,#000)}
+.name span{display:block}
+.name .l2{margin-right:-28%;position:relative}
+.hero-copy{max-width:31em;color:var(--muted);margin:24px 0 32px}
+.hero-copy strong{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(36px,6vw,64px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--text)}
+.btn.y{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.btn:hover{background:var(--text);color:var(--ink)}
+.photo{position:relative;justify-self:end;width:100%;max-width:460px;margin-bottom:-2px}
+.photo::before{content:"";position:absolute;right:-26px;top:-22px;width:62%;height:58%;background:var(--halftone);opacity:.55;z-index:0}
+.photo::after{content:"";position:absolute;left:-22px;bottom:-22px;width:72%;height:58%;background:var(--violet);z-index:0}
+.photo img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:contrast(1.08) saturate(.9);border:3px solid var(--text)}
+.photo figcaption{position:absolute;z-index:2;left:12px;bottom:12px;background:var(--ink);color:var(--muted);padding:4px 8px}
+
+.tape{position:relative;z-index:4;margin:-34px calc(var(--gut)*-1) 0;transform:rotate(-2deg);background:var(--yellow);color:var(--ink);border-block:5px solid var(--ink);box-shadow:0 10px 0 rgba(0,0,0,.35);overflow:hidden;white-space:nowrap}
+.tape .run{display:flex;gap:28px;align-items:center;padding:10px 0;font:400 clamp(20px,2.6vw,30px)/1 var(--display);letter-spacing:.06em;text-transform:uppercase}
+.tape .run span{flex:none}
+.tape .run i{flex:none;width:46px;height:22px;background:var(--stripes)}
+.after-tape{height:clamp(40px,6vw,70px)}
+
+/* sections */
+section{padding-block:clamp(56px,8vw,96px);position:relative}
+.sec-head{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:6px 18px;margin-bottom:clamp(28px,4vw,44px);border-bottom:3px solid var(--text);padding-bottom:12px}
+.sec-head .no{font:400 clamp(44px,6vw,72px)/.8 var(--display);color:var(--yellow)}
+.sec-head h2{font:400 clamp(34px,5vw,60px)/.98 var(--display);text-transform:uppercase;margin:0;letter-spacing:.01em}
+.sec-head .note{grid-column:1/-1;color:var(--muted)}
+
+/* about + stats */
+.about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about p{margin:0;font-size:clamp(17px,1.6vw,19px);line-height:1.7}
+.about p strong{color:var(--yellow);font-weight:600}
+.stats{display:grid;grid-template-columns:1fr;border:2px solid var(--text)}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:20px;padding:16px 20px;border-bottom:2px solid var(--text)}
+.stat:last-child{border-bottom:0}
+.stat b{font:400 clamp(60px,7vw,88px)/.85 var(--display);color:var(--yellow);min-width:2.2ch}
+.stat b sup{font-size:.45em;vertical-align:.95em;margin-right:2px}
+.stat span{font:600 13px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.stat:nth-child(2){background:var(--violet)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* entries (experience, labs) */
+.entries{display:grid;gap:0}
+.entry{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line);position:relative}
+.entry::before{content:"";position:absolute;top:-1px;left:0;width:64px;height:5px;background:var(--stripes)}
+.entry:first-child{border-top:0}.entry:first-child::before{display:none}
+.when{font:600 13px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--yellow);padding-top:6px}
+.entry h3{font:600 clamp(19px,2vw,22px)/1.25 var(--sans);margin:0 0 2px}
+.entry .org{display:block;color:var(--muted);font:500 14px var(--mono);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+.entry p{margin:0 0 12px;color:var(--muted);max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.tags li{font:500 12px/1 var(--mono);letter-spacing:.04em;padding:6px 8px;border:1px solid #6b616c;color:var(--text)}
+.status{display:inline-block;background:var(--yellow);color:var(--ink);padding:3px 7px;margin-top:4px}
+@media(max-width:700px){.entry{grid-template-columns:1fr}.when{padding-top:0}}
+
+details{margin-top:14px;border:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px;padding:0 14px;font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--acento);font-weight:800}
+summary::after{content:"+";font:400 24px/1 var(--display);color:var(--yellow)}
 details[open] summary::after{content:"–"}
-.case{border-left:3px solid var(--acento);padding:4px 0 4px 16px;margin-top:4px;font-size:14px}
-.case dt{font-weight:700;margin-top:8px}.case dd{margin:2px 0 0;color:var(--mute)}
-.steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.steps li{background:var(--ink);color:var(--amarillo);border-radius:4px;padding:3px 9px}
-.est{font-weight:700;color:#fff}
-.links .row{margin-bottom:12px}
-.links a{text-decoration:none;font-weight:600;border-bottom:3px solid var(--acento)}
-.links a::after{content:" ↗"}
-footer{max-width:760px;margin:0 auto;padding:18px 28px 40px;color:var(--lila2);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
-@media(max-width:600px){.top,main,footer{padding-left:18px;padding-right:18px}.hero{margin:0 -18px 36px;padding:20px 0 0 18px;grid-template-columns:minmax(0,1fr) 44%;gap:4px}.hero .txt{gap:20px;padding-bottom:16px}.hero .role{margin-left:0;font-size:10px;padding:8px 30px}.role::before,.role::after{width:20px}.facts b{font-size:48px}.row{grid-template-columns:1fr}}
+details[open] summary{border-bottom:1px solid var(--line)}
+.case{margin:0;padding:6px 14px 16px;font-size:15px}
+.case dt{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);margin-top:12px}
+.case dd{margin:4px 0 0;color:var(--muted)}
+.steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--bg2);border-left:3px solid var(--yellow);padding:5px 10px;color:var(--text);font-size:14px}
+.steps li::before{content:counter(s,decimal-leading-zero) " ";font:600 11px var(--mono);color:var(--yellow)}
+.est{color:var(--text);font-weight:600}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;border:2px solid var(--text)}
+.cert{padding:20px;border-right:2px solid var(--text)}
+.cert:last-child{border-right:0}
+.cert .mono{color:var(--muted)}
+.cert h3{font:400 30px/1 var(--display);text-transform:uppercase;margin:10px 0 6px;letter-spacing:.02em}
+.cert p{margin:0;color:var(--muted)}
+.cert.live{background:var(--yellow);color:var(--ink)}
+.cert.live .mono,.cert.live p{color:var(--ink)}
+@media(max-width:860px){.cert{border-right:0;border-bottom:2px solid var(--text)}.cert:last-child{border-bottom:0}}
+
+/* services: color block */
+.services{background:var(--violet)}
+.services .sec-head{border-color:var(--text)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(20px,3vw,36px)}
+.svc>div{border-top:5px solid var(--yellow);padding-top:14px}
+.svc .mono{color:var(--text);opacity:.85}
+.svc h3{font:400 clamp(26px,2.6vw,32px)/1.05 var(--display);text-transform:uppercase;margin:8px 0 10px;letter-spacing:.02em}
+.svc p{margin:0;color:#E6DEE4}
+
+/* contact */
+.contact .big{font:400 clamp(44px,9vw,120px)/.9 var(--display);text-transform:uppercase;margin:0 0 28px;letter-spacing:-.005em}
+.contact .big a{text-decoration:none;color:var(--yellow);overflow-wrap:anywhere}
+.contact .big a:hover{text-decoration:underline;text-decoration-thickness:4px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));column-gap:40px;border-top:3px solid var(--text)}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:56px}
+.links a:hover{color:var(--yellow)}
+.links a span:last-child{font:600 13px var(--mono);color:var(--muted)}
+
+footer{border-top:6px solid transparent;border-image:var(--stripes) 6;padding-block:22px 34px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .name .l2{margin-right:0}
+  .photo{justify-self:start;max-width:min(420px,88%);margin:8px 0 0 auto}
+  .cta{margin-bottom:28px}
+}
+@media(max-width:560px){.name{font-size:22vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="top">
-  <a class="mark" href="#" aria-label="acorona.net"><img src="assets/logo.svg" width="64" height="43" alt="acorona.net"></a>
+<div class="wrap top">
+  <a class="mark" href="#top" aria-label="acorona.net"><img src="assets/logo-light.svg" width="58" height="39" alt="acorona.net"></a>
+  <nav aria-label="Sections">
+    <a href="#about"><span class="en">About</span><span class="es">Sobre mí</span></a>
+    <a href="#work"><span class="en">Experience</span><span class="es">Experiencia</span></a>
+    <a href="#labs"><span class="en">Projects</span><span class="es">Proyectos</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+  </nav>
   <div class="lang" role="group" aria-label="Language / Idioma"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
 </div>
 
-<main>
+<main id="top">
 <header class="hero">
-  <div class="txt">
-    <h1>Joaquín<br>Corona</h1>
-    <div class="role">IT Engineer</div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-meta mono"><span><b>Vol. 01</b> — acorona.net</span><span><span class="en">Mexico City · Remote</span><span class="es">CDMX · Remoto</span></span><span>EN / ES</span></div>
+        <h1 class="name"><span>Joaquín</span><span class="l2">Corona</span></h1>
+        <p class="hero-copy"><span class="en"><strong>IT Engineer</strong> working in Microsoft 365, Intune and endpoint support. I automate the repetitive parts with PowerShell and Python.</span><span class="es"><strong>IT Engineer</strong> en Microsoft 365, Intune y soporte de endpoints. Automatizo lo repetitivo con PowerShell y Python.</span></p>
+        <div class="cta">
+          <a class="btn y" href="cv.pdf" target="_blank" rel="noopener"><span class="en">Download CV</span><span class="es">Descargar CV</span></a>
+          <a class="btn" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+        </div>
+      </div>
+      <figure class="photo" style="margin-top:0;margin-right:0">
+        <img src="foto.jpg" width="900" height="900" alt="Joaquín Corona">
+        <figcaption class="mono">Fig. 01 — J. Corona</figcaption>
+      </figure>
+    </div>
   </div>
-  <img src="foto-recorte.webp" width="640" height="626" alt="Joaquín Corona">
+  <div class="tape" role="img" aria-label="IT Engineer">
+    <div class="run" aria-hidden="true">
+      <i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i>
+    </div>
+  </div>
+  <div class="after-tape"></div>
 </header>
 
-<div class="facts">
-  <div><b><i>+</i>4</b><span class="en">years in IT</span><span class="es">años en TI</span></div>
-  <div><b><i>+</i>7</b><span class="en">years helping users</span><span class="es">años ayudando a usuarios</span></div>
-  <div><b><i>+</i>10</b><span class="en">years hooked on tech</span><span class="es">años enganchado a la tecnología</span></div>
-</div>
-
-<section>
-  <h2><span class="en">About</span><span class="es">Sobre mí</span></h2>
-  <p><span class="en">I've been hooked on tech for over ten years and working in IT for four, supporting a Microsoft 365 and Intune environment with 1,000+ devices for teams across North America and Latin America. I like fixing things for good: I automate repetitive work with PowerShell and Python and rebuild real problems as lab projects. Preparing for MD-102.</span><span class="es">Llevo más de diez años enganchado a la tecnología y cuatro trabajando en TI, dando soporte a un entorno de Microsoft 365 e Intune con más de 1,000 equipos para equipos en Norteamérica y Latinoamérica. Me gusta resolver las cosas de raíz: automatizo el trabajo repetitivo con PowerShell y Python y recreo problemas reales como proyectos de laboratorio. Me preparo para MD-102.</span></p>
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2><span class="en">About</span><span class="es">Sobre mí</span></h2></div>
+    <div class="about-grid">
+      <p><span class="en">I've been hooked on tech for over ten years and working in IT for four, supporting a Microsoft 365 and Intune environment with <strong>1,000+ devices</strong> for teams across North America and Latin America. I like fixing things for good: I automate repetitive work with PowerShell and Python and rebuild real problems as lab projects. <strong>Preparing for MD-102.</strong></span><span class="es">Llevo más de diez años enganchado a la tecnología y cuatro trabajando en TI, dando soporte a un entorno de Microsoft 365 e Intune con <strong>más de 1,000 equipos</strong> para equipos en Norteamérica y Latinoamérica. Me gusta resolver las cosas de raíz: automatizo el trabajo repetitivo con PowerShell y Python y recreo problemas reales como proyectos de laboratorio. <strong>Me preparo para MD-102.</strong></span></p>
+      <div class="stats">
+        <div class="stat"><b><sup>+</sup>4</b><span class="en">years in IT</span><span class="es">años en TI</span></div>
+        <div class="stat"><b><sup>+</sup>7</b><span class="en">years helping users</span><span class="es">años ayudando a usuarios</span></div>
+        <div class="stat"><b><sup>+</sup>10</b><span class="en">years hooked on tech</span><span class="es">años enganchado a la tecnología</span></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2><span class="en">Work Experience</span><span class="es">Experiencia</span></h2>
-  <div id="work"></div>
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2><span class="en">Work Experience</span><span class="es">Experiencia</span></h2></div>
+    <div class="entries" id="work-list"></div>
+  </div>
 </section>
 
-<section>
-  <h2><span class="en">Lab Projects</span><span class="es">Proyectos de laboratorio</span></h2>
-  <p style="margin:-10px 0 24px;font-size:14px;color:var(--dim)"><span class="en">Anonymized rebuilds of real IT problems. Results are estimates until tested in production.</span><span class="es">Réplicas anónimas de problemas reales de TI. Los resultados son estimaciones hasta probarse en producción.</span></p>
-  <div id="labs"></div>
+<section id="labs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2><span class="en">Lab Projects</span><span class="es">Proyectos de laboratorio</span></h2><p class="note mono"><span class="en">Anonymized rebuilds of real IT problems · results are estimates until tested in production</span><span class="es">Réplicas anónimas de problemas reales de TI · resultados estimados hasta probarse en producción</span></p></div>
+    <div class="entries" id="lab-list"></div>
+  </div>
 </section>
 
-<section>
-  <h2><span class="en">Certifications</span><span class="es">Certificaciones</span></h2>
-  <div id="certs"></div>
+<section id="certs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2><span class="en">Certifications</span><span class="es">Certificaciones</span></h2></div>
+    <div class="certs">
+      <div class="cert live"><div class="mono"><span class="en">In progress · 2027</span><span class="es">En curso · 2027</span></div><h3>MD-102</h3><p>Endpoint Administrator</p></div>
+      <div class="cert"><div class="mono"><span class="en">Certified</span><span class="es">Certificado</span></div><h3>AZ-900</h3><p>Azure Fundamentals</p></div>
+      <div class="cert"><div class="mono"><span class="en">Course</span><span class="es">Curso</span></div><h3>ITSM</h3><p><span class="en">IT Service Management</span><span class="es">Gestión de servicios de TI</span></p></div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2><span class="en">Freelance Services</span><span class="es">Servicios freelance</span></h2>
-  <div id="svc"></div>
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2><span class="en">Freelance Services</span><span class="es">Servicios freelance</span></h2></div>
+    <div class="svc" id="svc-list"></div>
+  </div>
 </section>
 
-<section class="links">
-  <h2><span class="en">Links</span><span class="es">Enlaces</span></h2>
-  <div class="row"><div class="when"><span class="en">Email</span><span class="es">Correo</span></div><div><a href="mailto:hola@acorona.net">hola@acorona.net</a></div></div>
-  <div class="row"><div class="when">LinkedIn</div><div><a href="https://www.linkedin.com/in/jcoroa">in/jcoroa</a></div></div>
-  <div class="row"><div class="when">GitHub</div><div><a href="https://github.com/TonyCr99">@TonyCr99</a></div></div>
-  <div class="row"><div class="when">CV</div><div><a href="cv.pdf" target="_blank" rel="noopener">PDF</a></div></div>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2><span class="en">Contact</span><span class="es">Contacto</span></h2></div>
+    <p class="big"><a href="mailto:hola@acorona.net">hola@acorona.net</a></p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/jcoroa"><span>LinkedIn</span><span>in/jcoroa ↗</span></a>
+      <a href="https://github.com/TonyCr99"><span>GitHub</span><span>@TonyCr99 ↗</span></a>
+      <a href="cv.pdf" target="_blank" rel="noopener"><span>CV</span><span>PDF ↗</span></a>
+    </div>
+  </div>
 </section>
-
 </main>
-<footer>© 2026 Joaquín Corona · <span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></footer>
+
+<footer><div class="wrap mono"><span>© 2026 Joaquín Corona</span><span class="en">Mexico City · Remote</span><span class="es">Ciudad de México · Remoto</span></div></footer>
 
 <script>
 {
 const T=(en,es)=>`<span class="en">${en}</span><span class="es">${es}</span>`;
-const row=(when,title,desc,tags,extra='')=>`<div class="row"><div class="when">${when}</div><div class="what"><b>${title}</b>${desc?`<p>${desc}</p>`:''}${tags?`<div class="tags">${tags.join(' • ')}</div>`:''}${extra}</div></div>`;
+const tags=a=>a?`<ul class="tags">${a.map(t=>`<li>${t}</li>`).join('')}</ul>`:'';
 const work=[
- [T('2022 – present','2022 – hoy'),T('IT Support Technician III – Global communications company','IT Support Technician III – Empresa global de comunicaciones'),
-  T('Remote support for 1,000+ managed laptops and phones across North America and Latin America: enrollment, compliance, access and the full device lifecycle. 80+ tickets a month.','Soporte remoto a más de 1,000 laptops y teléfonos administrados en Norteamérica y Latinoamérica: inscripción, cumplimiento, accesos y ciclo de vida completo del equipo. Más de 80 tickets al mes.'),
-  ['Intune','Jamf Pro','Iru (Kandji)','Entra ID','Jira']],
- [T('Ongoing','Actual'),T('IT Support – Freelance','Soporte TI – Freelance'),
-  T('Remote and on-site support for small businesses: workstations, Microsoft 365, networks and hardware.','Soporte remoto y en sitio para pequeñas empresas: equipos, Microsoft 365, redes y hardware.'),
-  ['Microsoft 365','Windows','Networking']],
- ['2020 – 2022',T('Technical Support – Totalplay','Soporte técnico – Totalplay'),
-  T('Phone and chat support for internet, telephony and TV, with ticket follow-up and escalations.','Soporte por teléfono y chat de internet, telefonía y TV, con seguimiento de tickets y escalaciones.'),null],
- ['2019 – 2020',T('Technical Support Specialist – Laptown','Especialista de soporte técnico – Laptown'),
-  T('Hardware and software repair for computers, phones, printers and CCTV systems; branch inventory and vendors.','Reparación de hardware y software de computadoras, teléfonos, impresoras y CCTV; inventario y proveedores de sucursal.'),null]
+ {when:T('2022 — present','2022 — hoy'),role:'IT Support Technician III',org:T('Global communications company · remote','Empresa global de comunicaciones · remoto'),
+  d:T('Remote support for 1,000+ managed laptops and phones across North America and Latin America: enrollment, compliance, access and the full device lifecycle. 80+ tickets a month.','Soporte remoto a más de 1,000 laptops y teléfonos administrados en Norteamérica y Latinoamérica: inscripción, cumplimiento, accesos y ciclo de vida completo del equipo. Más de 80 tickets al mes.'),
+  t:['Intune','Jamf Pro','Iru (Kandji)','Entra ID','Jira']},
+ {when:T('Ongoing','Actual'),role:T('IT Support','Soporte TI'),org:'Freelance',
+  d:T('Remote and on-site support for small businesses: workstations, Microsoft 365, networks and hardware.','Soporte remoto y en sitio para pequeñas empresas: equipos, Microsoft 365, redes y hardware.'),
+  t:['Microsoft 365','Windows','Networking']},
+ {when:'2020 — 2022',role:T('Technical Support','Soporte técnico'),org:'Totalplay',
+  d:T('Phone and chat support for internet, telephony and TV, with ticket follow-up and escalations.','Soporte por teléfono y chat de internet, telefonía y TV, con seguimiento de tickets y escalaciones.')},
+ {when:'2019 — 2020',role:T('Technical Support Specialist','Especialista de soporte técnico'),org:'Laptown',
+  d:T('Hardware and software repair for computers, phones, printers and CCTV systems; branch inventory and vendors.','Reparación de hardware y software de computadoras, teléfonos, impresoras y CCTV; inventario y proveedores de sucursal.')}
 ];
-document.getElementById('work').innerHTML=work.map(w=>row(...w)).join('');
+document.getElementById('work-list').innerHTML=work.map(w=>`<article class="entry"><div class="when">${w.when}</div><div><h3>${w.role}</h3><span class="org">${w.org}</span><p>${w.d}</p>${tags(w.t)}</div></article>`).join('');
 const labs=[
  {w:T('Prototype','Prototipo'),t:T('IT Procurement Automation','Automatización de compras de TI'),
   d:T('Turns an approved laptop request into a quote and purchase order without copying data by hand.','Convierte una solicitud de laptop aprobada en cotización y orden de compra sin copiar datos a mano.'),
@@ -155,7 +295,7 @@ const labs=[
   d:T('Laptops ship sealed and set themselves up for staff in places with no local IT.','Las laptops llegan selladas y se configuran solas para personal en lugares sin TI local.'),
   tags:['Autopilot','Intune','Azure Functions','Microsoft Graph'],
   p:T('New hires waited for a technician or a pre-configured laptop.','Las nuevas contrataciones esperaban a un técnico o una laptop preconfigurada.'),
-  steps:[T('Sealed laptop','Laptop sellada'),T('Autopilot','Autopilot'),T('Graph assigns user and apps','Graph asigna usuario y apps'),T('Intune policies','Políticas de Intune'),T('Ready','Lista')],
+  steps:[T('Sealed laptop','Laptop sellada'),'Autopilot',T('Graph assigns user and apps','Graph asigna usuario y apps'),T('Intune policies','Políticas de Intune'),T('Ready','Lista')],
   r:T('Same-day setup (target, to be tested in a demo tenant)','Configuración el mismo día (meta, se probará en tenant de prueba)')},
  {w:T('In progress','En curso'),t:T('Asset Inventory Automation','Automatización de inventario'),
   d:T('Registers devices and sends delivery and return agreements for e-signature automatically.','Registra equipos y envía responsivas de entrega y devolución a firma electrónica automáticamente.'),
@@ -164,20 +304,14 @@ const labs=[
   steps:[T('Device received','Equipo recibido'),T('Asset in Snipe-IT','Activo en Snipe-IT'),T('Agreement sent','Responsiva enviada'),T('Signed copy linked','Copia firmada ligada')],
   r:T('One source of truth (goal)','Una sola fuente de verdad (objetivo)')}
 ];
-document.getElementById('labs').innerHTML=labs.map(l=>row(l.w,l.t,l.d,l.tags,
- `<details><summary>${T('Case study','Caso de estudio')}</summary><dl class="case"><dt>${T('Problem','Problema')}</dt><dd>${l.p}</dd><dt>${T('How it works','Cómo funciona')}</dt><dd><ol class="steps">${l.steps.map(s=>`<li>${s}</li>`).join('')}</ol></dd><dt>${T('Result','Resultado')}</dt><dd class="est">${l.r}</dd><dt>${T('Code','Código')}</dt><dd>${T('Repository in preparation','Repositorio en preparación')}</dd></dl></details>`)).join('');
-const certs=[
- ['2027',`MD-102 · Endpoint Administrator <span class="badge">${T('in progress','en curso')}</span>`],
- [T('Certified','Certificado'),'AZ-900 · Azure Fundamentals'],
- [T('Course','Curso'),T('IT Service Management (ITSM)','Gestión de servicios de TI (ITSM)')]
-];
-document.getElementById('certs').innerHTML=certs.map(c=>row(c[0],c[1])).join('');
+document.getElementById('lab-list').innerHTML=labs.map((l,i)=>`<article class="entry"><div class="when">P-0${i+1}<br><span class="status mono">${l.w}</span></div><div><h3>${l.t}</h3><p>${l.d}</p>${tags(l.tags)}
+<details><summary>${T('Case study','Caso de estudio')}</summary><dl class="case"><dt>${T('Problem','Problema')}</dt><dd>${l.p}</dd><dt>${T('How it works','Cómo funciona')}</dt><dd><ol class="steps">${l.steps.map(s=>`<li>${s}</li>`).join('')}</ol></dd><dt>${T('Result','Resultado')}</dt><dd class="est">${l.r}</dd><dt>${T('Code','Código')}</dt><dd>${T('Repository in preparation','Repositorio en preparación')}</dd></dl></details></div></article>`).join('');
 const svc=[
- [T('Remote · On-site','Remoto · En sitio'),T('Help desk','Help desk'),T('Computer setup, Microsoft 365, email, printers and everyday issues.','Configuración de equipos, Microsoft 365, correo, impresoras y problemas del día a día.')],
- [T('On-site','En sitio'),T('Security cameras and basic networks','Cámaras de seguridad y redes básicas'),T('CCTV maintenance, Wi-Fi, routers and small office cabling.','Mantenimiento de CCTV, Wi-Fi, routers y cableado de oficinas pequeñas.')],
+ [T('Remote · On-site','Remoto · En sitio'),'Help desk',T('Computer setup, Microsoft 365, email, printers and everyday issues.','Configuración de equipos, Microsoft 365, correo, impresoras y problemas del día a día.')],
+ [T('On-site','En sitio'),T('Security cameras & basic networks','Cámaras de seguridad y redes básicas'),T('CCTV maintenance, Wi-Fi, routers and small office cabling.','Mantenimiento de CCTV, Wi-Fi, routers y cableado de oficinas pequeñas.')],
  [T('Remote','Remoto'),T('Basic website maintenance','Mantenimiento básico de sitios web'),T('Updates, hosting and domain migrations, backups and small changes.','Actualizaciones, migración de hosting y dominio, respaldos y cambios menores.')]
 ];
-document.getElementById('svc').innerHTML=svc.map(s=>row(...s)).join('');
+document.getElementById('svc-list').innerHTML=svc.map(s=>`<div><div class="mono">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
 const set=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;
  for(const x of['en','es'])document.getElementById('b-'+x).setAttribute('aria-pressed',x===l);
  try{localStorage.setItem('lang',l)}catch(e){}};
