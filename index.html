@@ -92,7 +92,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .lines a:hover span{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:4px}
 .lines .lbl{grid-column:1/-1;border:0;padding:10px 0 2px;color:var(--soft)}
 
-/* Portrait. To swap the photo, replace foto.jpg (2:3 works best; currently 940×1410).
+/* Portrait. To swap the photo, replace foto.jpg (2:3 works best; currently 768×1152).
    Adjust --focus to move the crop. */
 .portrait{grid-area:photo;position:relative;margin:clamp(-70px,-4.5vw,-30px) 0 0;align-self:start;--focus:50% 0%;z-index:1}
 .portrait .frame{position:relative;z-index:1;overflow:hidden;background:var(--char);box-shadow:-18px 18px 0 var(--plum)}
@@ -382,7 +382,7 @@ html[data-theme=dark] .cert.live,html[data-theme=dark] .cert.live .mono,html[dat
 
       <!-- Portrait: replace foto.jpg to update. Move the crop with --focus. -->
       <figure class="portrait">
-        <div class="frame"><img src="foto.jpg" width="940" height="1410" alt="Portrait of Joaquín Corona"></div>
+        <div class="frame"><img src="foto.jpg" width="768" height="1152" alt="Portrait of Joaquín Corona"></div>
         <figcaption class="mono">Fig. 01 — J. Corona</figcaption>
         <div class="tape" aria-hidden="true"><i></i><span>IT Engineer</span><i></i><span>IT Engineer</span><i></i></div>
       </figure>
